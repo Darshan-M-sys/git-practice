@@ -1,0 +1,7 @@
+h1{
+  color: rgb(68, 22, 141);
+}
+body{
+  box-sizing: border-box;
+  background: hsl(180, 7%, 89%);
+}
